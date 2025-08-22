@@ -1,0 +1,283 @@
+/* --- DRUM Modern Card Theme --- */
+
+/* 1. Root Variables */
+:root {
+    --primary-color: #0A4D68; /* Deep Blue */
+    --secondary-color: #088395; /* Teal Blue */
+    --accent-color: #05BFDB; /* Bright Cyan */
+    --text-color: #333;
+    --bg-color: #F0F5F9; /* Light Grayish Blue */
+    --card-bg: #FFFFFF;
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Lato', sans-serif;
+    --container-width: 90%;
+    --max-container-width: 1200px;
+    --border-radius: 8px;
+}
+
+/* 2. Global Styles */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--border-radius);
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    padding: 4rem 0;
+    width: var(--container-width);
+    margin: 0 auto;
+    max-width: var(--max-container-width);
+}
+
+/* Main layout grid */
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+/* 3. Helper Classes */
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: var(--border-radius);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+/* --- Section Styling (Mobile First) --- */
+
+/* Header & Hero */
+.hero {
+    padding: 2rem 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--card-bg);
+    padding: 1rem 5%;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    margin-bottom: 2rem;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.nav-links {
+    display: none;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text {
+    padding: 2rem 0;
+}
+
+.hero-illustration {
+    order: -1; /* Image on top on mobile */
+    padding: 1rem;
+}
+
+/* About Section */
+.about-section {
+    /* Full width card */
+}
+
+/* Eligibility Section */
+.eligibility-section .grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.grid-item {
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    box-shadow: none;
+    border: 1px solid #eee;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.grid-item i {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+/* Location Section */
+.location-section .card {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+}
+
+/* Testimonial Section */
+.testimonial-section blockquote {
+    font-size: 1.5rem;
+    font-style: italic;
+    font-family: var(--font-heading);
+    max-width: 700px;
+    margin: 0 auto 1rem auto;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: #fff;
+    text-align: center;
+    padding: 3rem 1rem;
+    border-radius: var(--border-radius);
+}
+
+footer h2 {
+    color: #fff;
+}
+
+footer .cta-button {
+    background-color: var(--accent-color);
+}
+footer .cta-button:hover {
+    background-color: #fff;
+    color: var(--primary-color);
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 1.5rem;
+    margin: 0 0.75rem;
+}
+
+.social-links {
+    margin-bottom: 1rem;
+}
+
+/* --- Media Queries --- */
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 3.5rem;
+    }
+    h2 {
+        font-size: 2.5rem;
+    }
+    .nav-links {
+        display: flex;
+    }
+    .nav-links li {
+        margin-left: 2rem;
+    }
+    .hero-content {
+        grid-template-columns: 1fr 1fr;
+        text-align: left;
+    }
+    .hero-illustration {
+        order: 1;
+    }
+    .eligibility-section .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .location-section .card {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        text-align: left;
+    }
+}
+
+@media (min-width: 1024px) {
+    .eligibility-section .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
